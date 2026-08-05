@@ -1,9 +1,9 @@
 <h1 align="center">Heya! I am Rinav</h1>
 <h3 align="center">From Jammu and Kashmir, India</h3>
 
-- I’m currently learning **full-stack, C/C++ and Golang development**
+- I’m currently learning **full-stack, systems, C/C++, and Golang development**
 
-- Reach me on: **rinavhansa4@gmail.com** , **rinav_2022bcse005@nitsri.ac.in**
+- Reach me on: **rinavhansa4@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
