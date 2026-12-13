@@ -1,5 +1,6 @@
 <h1 align="center">Heya! I am Rinav</h1>
 <h3 align="center">From Jammu and Kashmir, India</h3>
+<h3 align="center">Currently in Pune, India</h3>
 
 - I’m currently learning **full-stack, systems, C/C++, and Golang development**
 
